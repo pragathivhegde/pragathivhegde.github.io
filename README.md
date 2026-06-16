@@ -21,8 +21,8 @@
 ### Smart Traffic Signal Using Raspberry Pi
 A smart traffic management system using sensors and Python.
 
-### Student Database Management System
-A database project using SQL.
+### Museum Marketplace 
+A project using html and css
 
 ## Education
 Bachelor of Engineering (CSE)
