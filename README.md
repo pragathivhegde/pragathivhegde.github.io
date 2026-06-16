@@ -27,6 +27,17 @@ A database project using SQL.
 ## Education
 Bachelor of Engineering (CSE)
 
+## Achievements
+- Built Smart Traffic Signal Project using Raspberry Pi
+- Learning iot with AI
+
+## Languages
+- English
+- Kannada
+
+## Hobbies
+- Art and Craft
+- Learning New Technologies
 ## Contact
 GitHub: https://github.com/pragathivhegde
 
