@@ -18,9 +18,6 @@
 
 ## Projects
 
-### Smart Traffic Signal Using Raspberry Pi
-A smart traffic management system using sensors and Python.
-
 ### Museum Marketplace 
 A project using html and css
 
